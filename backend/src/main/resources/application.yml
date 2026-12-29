@@ -1,0 +1,10 @@
+server:
+  port: ${PORT:8000}
+
+app:
+  aws-region: ${DEFAULT_AWS_REGION:us-east-1}
+  bedrock-model-id: ${BEDROCK_MODEL_ID:amazon.nova-micro-v1:0}
+  use-s3: ${USE_S3:false}
+  s3-bucket: ${S3_BUCKET:}
+  memory-dir: ${MEMORY_DIR:../memory}
+  cors-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:3000}
